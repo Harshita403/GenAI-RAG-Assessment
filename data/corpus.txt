@@ -1,0 +1,9 @@
+The system architecture uses an automated horizontal scaling mechanism. When CPU utilization exceeds 75% for sustained periods, the orchestrator triggers new microservice instances.
+
+To handle peak load effectively, a distributed redis caching layer is implemented. This reduces the database read stress by caching frequently accessed session tokens and catalog data.
+
+A high-performance reverse proxy and load balancer distributed incoming traffic using a round-robin algorithm. It performs health checks to ensure traffic is only routed to active nodes.
+
+Database writes are managed via an asynchronous message queue using RabbitMQ. This ensures that sudden spikes in user activity do not overwhelm the core PostgreSQL database.
+
+For data storage and fast retrieval, the application separates transactional operational data from analytical data pools, employing a strict read-replica architecture for heavy dashboard queries.

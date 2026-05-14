@@ -1,0 +1,4 @@
+Input Query,Strategy A (Raw Vector Search) ,Strategy B (AI-Enhanced Retrieval) ,Observation
+"""How does the system handle peak load?"" ","Retrieves chunks containing the exact keywords ""peak load"".","Model rewrites query to focus on ""scaling"" and ""high traffic,"" finding deeper architectural chunks.",Strategy B is superior as it captures the intent behind handling traffic spikes.
+"""Explain the storage architecture and replicas.""","Finds basic mentions of ""storage.""","Rewritten query searches for ""database reliability"" and ""read-replica"" setup.",Strategy B retrieved specific technical details that a raw search missed.
+"""What happens when CPU usage is high?""","Looks for the specific term ""CPU usage.""","Expanded query looks for ""resource management"" and ""auto-scaling triggers.""",Strategy B provides a more comprehensive answer by connecting CPU health to system triggers.
